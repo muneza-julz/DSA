@@ -6,17 +6,17 @@ compare with elts on left side
 
 i=0, 1st iteration
 min_index=0(i)
-compare with elts of index 1 to -1
+compare with elts of index 1 to n-13
 arr[j] > arr[min] => min_index = j; 
 loop() through the whole unsorted array
 swap arr[i] with arr[min_index]
 */ 
 
-// void swap(int &n, int &x){
-//     int temp = x;
-//     x = n;
-//     n = temp;
-// }
+void swap(int n, int x){
+    int temp = x;
+    x = n;
+    n = temp;
+}
 
 void selectionSort(int arr[], int n){
     for(int i=0; i<n; i++){
